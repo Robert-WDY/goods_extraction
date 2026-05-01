@@ -1,0 +1,17 @@
+confidence_rules:
+  auto_accept_threshold: 0.85
+  review_threshold: 0.60
+  reject_below: 0.30
+
+file_keywords:
+  price: [价格表, 报价表, 供货价, 批发价, 价目]
+  set: [套装, 三件套, 情侣套装, 组合]
+  material: [材质, 材料, 热转印, 打印材料, 靓膜]
+  image_folder: [图片]
+  document_folder: [文档, 资料, 介绍]
+
+parser_routing:
+  image: ImageExtractor
+  pdf: PDFExtractor
+  spreadsheet: ExcelExtractor
+  presentation: PPTExtractor

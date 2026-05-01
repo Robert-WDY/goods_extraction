@@ -1,0 +1,71 @@
+﻿raw_zip_name,decoded_path,file_id,is_directory,file_type,business_type_guess,extension,size_bytes,size_mb,folder_context,filename,model_code_hints,keyword_hints,recommended_parser
+海元找货助手_图片汇总/,海元找货助手_图片汇总/,dir_e526bd9402cd,True,directory,folder_context,,0,0.0,.,海元找货助手_图片汇总,,图片,FolderContextExtractor
+海元找货助手_图片汇总/19路加/,海元找货助手_图片汇总/19路加/,dir_4c55f27c8175,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,19路加,,图片,FolderContextExtractor
+海元找货助手_图片汇总/19路加/10-H4544-S.jpg,海元找货助手_图片汇总/19路加/10-H4544-S.jpg,file_17946afbe872,False,image,general_product_image,.jpg,152384,0.145,海元找货助手_图片汇总/19路加,10-H4544-S.jpg,H4544-S,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/2-路加框式牌20款/,海元找货助手_图片汇总/2-路加框式牌20款/,dir_3fc69a092073,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,2-路加框式牌20款,,图片|框式牌,FolderContextExtractor
+海元找货助手_图片汇总/2-路加框式牌20款/10-H4392F.jpg,海元找货助手_图片汇总/2-路加框式牌20款/10-H4392F.jpg,file_f2519205d7f6,False,image,award_product_image,.jpg,188390,0.18,海元找货助手_图片汇总/2-路加框式牌20款,10-H4392F.jpg,H4392,图片|框式牌,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/3-路加奖盘奖牌/,海元找货助手_图片汇总/3-路加奖盘奖牌/,dir_6edba0f5f84d,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,3-路加奖盘奖牌,,图片|奖牌|奖盘,FolderContextExtractor
+海元找货助手_图片汇总/3-路加奖盘奖牌/1-H2501.jpg,海元找货助手_图片汇总/3-路加奖盘奖牌/1-H2501.jpg,file_b03022b56c9e,False,image,award_product_image,.jpg,468861,0.447,海元找货助手_图片汇总/3-路加奖盘奖牌,1-H2501.jpg,H2501,图片|奖牌|奖盘,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/4-皮面高档牌/,海元找货助手_图片汇总/4-皮面高档牌/,dir_0b6c9f0f7bb0,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,4-皮面高档牌,,图片|皮面,FolderContextExtractor
+海元找货助手_图片汇总/4-皮面高档牌/10-H4470.jpg,海元找货助手_图片汇总/4-皮面高档牌/10-H4470.jpg,file_7ab44c5cd48b,False,image,general_product_image,.jpg,327041,0.312,海元找货助手_图片汇总/4-皮面高档牌,10-H4470.jpg,H4470,图片|皮面,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/5-皮面高档牌/,海元找货助手_图片汇总/5-皮面高档牌/,dir_91886479fe5b,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,5-皮面高档牌,,图片|皮面,FolderContextExtractor
+海元找货助手_图片汇总/5-皮面高档牌/10-H4510-X.jpg,海元找货助手_图片汇总/5-皮面高档牌/10-H4510-X.jpg,file_3af2a51bf2f6,False,image,general_product_image,.jpg,392443,0.374,海元找货助手_图片汇总/5-皮面高档牌,10-H4510-X.jpg,H4510-X,图片|皮面,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/6-圆形盾形奖牌/,海元找货助手_图片汇总/6-圆形盾形奖牌/,dir_7aa1518700f4,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,6-圆形盾形奖牌,,图片|奖牌|盾形,FolderContextExtractor
+海元找货助手_图片汇总/6-圆形盾形奖牌/10-H2246.jpg,海元找货助手_图片汇总/6-圆形盾形奖牌/10-H2246.jpg,file_4f27563832d6,False,image,award_product_image,.jpg,531590,0.507,海元找货助手_图片汇总/6-圆形盾形奖牌,10-H2246.jpg,H2246,图片|奖牌|盾形,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/7-三折盒/,海元找货助手_图片汇总/7-三折盒/,dir_76f77af01977,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,7-三折盒,,图片,FolderContextExtractor
+海元找货助手_图片汇总/7-三折盒/10-Y4493银.jpg,海元找货助手_图片汇总/7-三折盒/10-Y4493银.jpg,file_1c7eb11e71c2,False,image,general_product_image,.jpg,311450,0.297,海元找货助手_图片汇总/7-三折盒,10-Y4493银.jpg,Y4493,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/8-经典奖牌/,海元找货助手_图片汇总/8-经典奖牌/,dir_ae95fd72f223,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,8-经典奖牌,,图片|奖牌,FolderContextExtractor
+海元找货助手_图片汇总/8-经典奖牌/10-H4127.jpg,海元找货助手_图片汇总/8-经典奖牌/10-H4127.jpg,file_bd171989b03a,False,image,award_product_image,.jpg,477275,0.455,海元找货助手_图片汇总/8-经典奖牌,10-H4127.jpg,H4127,图片|奖牌,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/临沂领航公文包——有价格/,海元找货助手_图片汇总/临沂领航公文包——有价格/,dir_8676271f68b3,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,临沂领航公文包——有价格,,图片|公文包,FolderContextExtractor
+海元找货助手_图片汇总/临沂领航公文包——有价格/领航公文包(3).pdf,海元找货助手_图片汇总/临沂领航公文包——有价格/领航公文包(3).pdf,file_2a32d764963f,False,pdf,price_pdf,.pdf,2170788,2.07,海元找货助手_图片汇总/临沂领航公文包——有价格,领航公文包(3).pdf,,图片|公文包,PDFExtractor + OCRExtractor + TableExtractor
+海元找货助手_图片汇总/乐图笔记本图片/,海元找货助手_图片汇总/乐图笔记本图片/,dir_158d8b4f250d,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,乐图笔记本图片,,图片|笔记本,FolderContextExtractor
+海元找货助手_图片汇总/乐图笔记本图片/10胶装笔记本-LT90-09.png,海元找货助手_图片汇总/乐图笔记本图片/10胶装笔记本-LT90-09.png,file_b83fc421a931,False,image,notebook_product_image,.png,201515,0.192,海元找货助手_图片汇总/乐图笔记本图片,10胶装笔记本-LT90-09.png,LT90-09,图片|笔记本,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/乐图笔记本图片/9插套线装笔记本-LT85-07-3.png,海元找货助手_图片汇总/乐图笔记本图片/9插套线装笔记本-LT85-07-3.png,file_9f0029e4fb56,False,image,notebook_product_image,.png,82405,0.079,海元找货助手_图片汇总/乐图笔记本图片,9插套线装笔记本-LT85-07-3.png,LT85-07-3,图片|笔记本,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/九宁/,海元找货助手_图片汇总/九宁/,dir_6675d896813a,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,九宁,,图片,FolderContextExtractor
+海元找货助手_图片汇总/九宁/JP0011圆边款 (1).jpg,海元找货助手_图片汇总/九宁/JP0011圆边款 (1).jpg,file_448d0146fc53,False,image,general_product_image,.jpg,195658,0.187,海元找货助手_图片汇总/九宁,JP0011圆边款 (1).jpg,JP0011,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/博友雨伞图片/,海元找货助手_图片汇总/博友雨伞图片/,dir_bdda2448b047,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,博友雨伞图片,,图片|雨伞,FolderContextExtractor
+海元找货助手_图片汇总/博友雨伞图片/10BY-W071.png,海元找货助手_图片汇总/博友雨伞图片/10BY-W071.png,file_8f9a3997f30d,False,image,umbrella_product_image,.png,508215,0.485,海元找货助手_图片汇总/博友雨伞图片,10BY-W071.png,W071,图片|雨伞,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/和材奖杯图片/,海元找货助手_图片汇总/和材奖杯图片/,dir_e5a9995c9df2,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,和材奖杯图片,,图片|奖杯,FolderContextExtractor
+海元找货助手_图片汇总/和材奖杯图片/1.0镂空五星.png,海元找货助手_图片汇总/和材奖杯图片/1.0镂空五星.png,file_ba74209d72f0,False,image,award_product_image,.png,231650,0.221,海元找货助手_图片汇总/和材奖杯图片,1.0镂空五星.png,,图片|奖杯,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/天堂雨伞/,海元找货助手_图片汇总/天堂雨伞/,dir_8e5a6de34450,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,天堂雨伞,,图片|雨伞,FolderContextExtractor
+海元找货助手_图片汇总/天堂雨伞/1.33959E芳草沐光.png,海元找货助手_图片汇总/天堂雨伞/1.33959E芳草沐光.png,file_81bb3ccc68b0,False,image,umbrella_product_image,.png,66028,0.063,海元找货助手_图片汇总/天堂雨伞,1.33959E芳草沐光.png,,图片|雨伞,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/天宏水源地玻璃杯/,海元找货助手_图片汇总/天宏水源地玻璃杯/,dir_bc7d4e4a6ee3,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,天宏水源地玻璃杯,,图片|玻璃杯,FolderContextExtractor
+海元找货助手_图片汇总/天宏水源地玻璃杯/6011双层.png,海元找货助手_图片汇总/天宏水源地玻璃杯/6011双层.png,file_bda663f8ccfb,False,image,cup_product_image,.png,2572652,2.453,海元找货助手_图片汇总/天宏水源地玻璃杯,6011双层.png,,图片|玻璃杯,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/富光拾喜图片/,海元找货助手_图片汇总/富光拾喜图片/,dir_b253d6b482bb,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,富光拾喜图片,,图片,FolderContextExtractor
+海元找货助手_图片汇总/富光拾喜图片/10FGBE06-1092.png,海元找货助手_图片汇总/富光拾喜图片/10FGBE06-1092.png,file_a22ba6533f2f,False,image,general_product_image,.png,670213,0.639,海元找货助手_图片汇总/富光拾喜图片,10FGBE06-1092.png,,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/忠简简勋/,海元找货助手_图片汇总/忠简简勋/,dir_f0e4149c36ad,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,忠简简勋,,图片,FolderContextExtractor
+海元找货助手_图片汇总/忠简简勋/2026价格表.xlsx,海元找货助手_图片汇总/忠简简勋/2026价格表.xlsx,file_70654fbd09d5,False,spreadsheet,price_table_or_product_table,.xlsx,52832,0.05,海元找货助手_图片汇总/忠简简勋,2026价格表.xlsx,,价格表|图片,ExcelExtractor + HeaderMapper
+海元找货助手_图片汇总/我是上海久聚文化-15026554653/,海元找货助手_图片汇总/我是上海久聚文化-15026554653/,dir_8ae20f44d56c,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,我是上海久聚文化-15026554653,,图片,FolderContextExtractor
+海元找货助手_图片汇总/我是上海久聚文化-15026554653/批发报价表(总表)图片压缩版.xlsx,海元找货助手_图片汇总/我是上海久聚文化-15026554653/批发报价表(总表)图片压缩版.xlsx,file_972ecab12c56,False,spreadsheet,price_table_or_product_table,.xlsx,33888483,32.319,海元找货助手_图片汇总/我是上海久聚文化-15026554653,批发报价表(总表)图片压缩版.xlsx,,报价表|图片,ExcelExtractor + HeaderMapper
+海元找货助手_图片汇总/新时代笔记本套装/,海元找货助手_图片汇总/新时代笔记本套装/,dir_085a292f4dff,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,新时代笔记本套装,,图片|笔记本|套装,FolderContextExtractor
+海元找货助手_图片汇总/新时代笔记本套装/13.笔记本套装.png,海元找货助手_图片汇总/新时代笔记本套装/13.笔记本套装.png,file_0d86139d8673,False,image,set_product_image,.png,1502236,1.433,海元找货助手_图片汇总/新时代笔记本套装,13.笔记本套装.png,,图片|笔记本|套装,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/旭鑫挂牌/,海元找货助手_图片汇总/旭鑫挂牌/,dir_83b0bd857f24,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,旭鑫挂牌,,图片|挂牌,FolderContextExtractor
+海元找货助手_图片汇总/旭鑫挂牌/P07普通麦穗.png,海元找货助手_图片汇总/旭鑫挂牌/P07普通麦穗.png,file_7accaa63a2a5,False,image,award_product_image,.png,964996,0.92,海元找货助手_图片汇总/旭鑫挂牌,P07普通麦穗.png,P07,图片|挂牌,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/旭鑫金属奖杯/,海元找货助手_图片汇总/旭鑫金属奖杯/,dir_5aad45ed99f8,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,旭鑫金属奖杯,,图片|奖杯,FolderContextExtractor
+海元找货助手_图片汇总/旭鑫金属奖杯/137.png,海元找货助手_图片汇总/旭鑫金属奖杯/137.png,file_b0f75921880d,False,image,award_product_image,.png,119751,0.114,海元找货助手_图片汇总/旭鑫金属奖杯,137.png,,图片|奖杯,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/星凯水晶/,海元找货助手_图片汇总/星凯水晶/,dir_bc13d1067289,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,星凯水晶,,图片|水晶,FolderContextExtractor
+海元找货助手_图片汇总/星凯水晶/190屏风水晶奖杯.png,海元找货助手_图片汇总/星凯水晶/190屏风水晶奖杯.png,file_8687a3818d65,False,image,award_product_image,.png,20692,0.02,海元找货助手_图片汇总/星凯水晶,190屏风水晶奖杯.png,,图片|奖杯|水晶,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/毕加索品牌商黄旗军/,海元找货助手_图片汇总/毕加索品牌商黄旗军/,dir_888c74114b32,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,毕加索品牌商黄旗军,,图片,FolderContextExtractor
+海元找货助手_图片汇总/毕加索品牌商黄旗军/《飞翔》杯碟情侣套装P20-GC06.jpg,海元找货助手_图片汇总/毕加索品牌商黄旗军/《飞翔》杯碟情侣套装P20-GC06.jpg,file_737e33d5a2ba,False,image,set_product_image,.jpg,133938,0.128,海元找货助手_图片汇总/毕加索品牌商黄旗军,《飞翔》杯碟情侣套装P20-GC06.jpg,P20-GC06,图片|套装,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/清朴堂中式礼品定制/,海元找货助手_图片汇总/清朴堂中式礼品定制/,dir_51513347b12c,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,清朴堂中式礼品定制,,图片,FolderContextExtractor
+海元找货助手_图片汇总/清朴堂中式礼品定制/彩金祥云夜宴款-1.jpg,海元找货助手_图片汇总/清朴堂中式礼品定制/彩金祥云夜宴款-1.jpg,file_e53bebf3503e,False,image,general_product_image,.jpg,383851,0.366,海元找货助手_图片汇总/清朴堂中式礼品定制,彩金祥云夜宴款-1.jpg,,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/清朴堂中式礼品定制/顺风顺水天王护佑包拓印款-2.jpg,海元找货助手_图片汇总/清朴堂中式礼品定制/顺风顺水天王护佑包拓印款-2.jpg,file_8c1b4ee0a2a2,False,image,bag_product_image,.jpg,1474200,1.406,海元找货助手_图片汇总/清朴堂中式礼品定制,顺风顺水天王护佑包拓印款-2.jpg,,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/福州茜素热转印打印材料/,海元找货助手_图片汇总/福州茜素热转印打印材料/,dir_851bc2c284bd,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,福州茜素热转印打印材料,,图片|热转印|打印材料,FolderContextExtractor
+海元找货助手_图片汇总/福州茜素热转印打印材料/福州茜素热转印产品介绍-热转印纸厂家.pdf,海元找货助手_图片汇总/福州茜素热转印打印材料/福州茜素热转印产品介绍-热转印纸厂家.pdf,file_ef08439ed1fc,False,pdf,catalog_or_product_pdf,.pdf,6430999,6.133,海元找货助手_图片汇总/福州茜素热转印打印材料,福州茜素热转印产品介绍-热转印纸厂家.pdf,,图片|热转印|打印材料,PDFExtractor + OCRExtractor + TableExtractor
+海元找货助手_图片汇总/福州茜素热转印打印材料/靓膜（PF-150）应用及价格 2025-5-21.pdf,海元找货助手_图片汇总/福州茜素热转印打印材料/靓膜（PF-150）应用及价格 2025-5-21.pdf,file_45c5fefaa691,False,pdf,price_pdf,.pdf,190942,0.182,海元找货助手_图片汇总/福州茜素热转印打印材料,靓膜（PF-150）应用及价格 2025-5-21.pdf,,图片|热转印|打印材料|靓膜,PDFExtractor + OCRExtractor + TableExtractor
+海元找货助手_图片汇总/裕谦笔记 本图片/,海元找货助手_图片汇总/裕谦笔记 本图片/,dir_1319c6d413ba,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,裕谦笔记 本图片,,图片,FolderContextExtractor
+海元找货助手_图片汇总/裕谦笔记 本图片/10.保温杯三件套.jpg,海元找货助手_图片汇总/裕谦笔记 本图片/10.保温杯三件套.jpg,file_861e024c609e,False,image,set_product_image,.jpg,2785125,2.656,海元找货助手_图片汇总/裕谦笔记 本图片,10.保温杯三件套.jpg,,图片|三件套|保温杯,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/许明良/,海元找货助手_图片汇总/许明良/,dir_77ec771f77a9,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,许明良,,图片,FolderContextExtractor
+海元找货助手_图片汇总/许明良/128汝窑龙雀办公杯.png,海元找货助手_图片汇总/许明良/128汝窑龙雀办公杯.png,file_b0d40d448130,False,image,cup_product_image,.png,914046,0.872,海元找货助手_图片汇总/许明良,128汝窑龙雀办公杯.png,,图片|办公杯,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/起点挂牌/,海元找货助手_图片汇总/起点挂牌/,dir_9e1c0260faba,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,起点挂牌,,图片|挂牌,FolderContextExtractor
+海元找货助手_图片汇总/起点挂牌/QD01.png,海元找货助手_图片汇总/起点挂牌/QD01.png,file_bcb885d723da,False,image,award_product_image,.png,13179511,12.569,海元找货助手_图片汇总/起点挂牌,QD01.png,QD01,图片|挂牌,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/路加14-18图片/,海元找货助手_图片汇总/路加14-18图片/,dir_c4c1ec49a9f3,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,路加14-18图片,,图片,FolderContextExtractor
+海元找货助手_图片汇总/路加14-18图片/17-铝框奖牌(方形）供货价(1).jpg,海元找货助手_图片汇总/路加14-18图片/17-铝框奖牌(方形）供货价(1).jpg,file_c764fd220233,False,image,price_image_or_product_with_price,.jpg,7817119,7.455,海元找货助手_图片汇总/路加14-18图片,17-铝框奖牌(方形）供货价(1).jpg,,供货价|图片|奖牌,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/路加14-18文档/,海元找货助手_图片汇总/路加14-18文档/,dir_f8374c7cabba,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,路加14-18文档,,图片|文档,FolderContextExtractor
+海元找货助手_图片汇总/路加14-18文档/17-铝框奖牌(方形）供货价(1).jpg,海元找货助手_图片汇总/路加14-18文档/17-铝框奖牌(方形）供货价(1).jpg,file_0620a5f30804,False,image,price_image_or_product_with_price,.jpg,7817119,7.455,海元找货助手_图片汇总/路加14-18文档,17-铝框奖牌(方形）供货价(1).jpg,,供货价|图片|文档|奖牌,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/路加20/,海元找货助手_图片汇总/路加20/,dir_440e5ba5034d,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,路加20,,图片,FolderContextExtractor
+海元找货助手_图片汇总/路加20/10-H4592-SB.jpg,海元找货助手_图片汇总/路加20/10-H4592-SB.jpg,file_881ccc82d433,False,image,general_product_image,.jpg,155415,0.148,海元找货助手_图片汇总/路加20,10-H4592-SB.jpg,H4592-SB,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/路加9-13/,海元找货助手_图片汇总/路加9-13/,dir_ce7504f16b0f,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,路加9-13,,图片,FolderContextExtractor
+海元找货助手_图片汇总/路加9-13/10-H2291.jpg,海元找货助手_图片汇总/路加9-13/10-H2291.jpg,file_0d6a7fc74e52,False,image,general_product_image,.jpg,435611,0.415,海元找货助手_图片汇总/路加9-13,10-H2291.jpg,H2291,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier
+海元找货助手_图片汇总/邦德实业  【戈尔斯诺暖手宝、邦德资料/,海元找货助手_图片汇总/邦德实业  【戈尔斯诺暖手宝、邦德资料/,dir_86cb65f07db1,True,directory,folder_context,,0,0.0,海元找货助手_图片汇总,邦德实业  【戈尔斯诺暖手宝、邦德资料,,图片,FolderContextExtractor
+海元找货助手_图片汇总/邦德实业  【戈尔斯诺暖手宝、邦德资料/2L双喷加湿器.jpg,海元找货助手_图片汇总/邦德实业  【戈尔斯诺暖手宝、邦德资料/2L双喷加湿器.jpg,file_0a7beb668f8f,False,image,general_product_image,.jpg,77443,0.074,海元找货助手_图片汇总/邦德实业  【戈尔斯诺暖手宝、邦德资料,2L双喷加湿器.jpg,,图片,ImageExtractor + OCRExtractor + VLMExtractor + ImageQualityClassifier

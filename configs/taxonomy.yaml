@@ -1,0 +1,24 @@
+categories:
+  award_trophy_medal:
+    name: 奖杯奖牌
+    aliases: [奖杯, 奖牌, 奖盘, 挂牌, 盾牌, 框式牌, 水晶奖杯, 金属奖杯]
+    subcategories:
+      aluminum_frame_medal: [铝框奖牌, 框式牌]
+      leather_medal: [皮面高档牌, 皮面奖牌]
+      crystal_trophy: [水晶奖杯, 屏风水晶奖杯]
+      metal_trophy: [金属奖杯]
+  notebook:
+    name: 笔记本
+    aliases: [笔记本, 本子, 记事本, 胶装笔记本, 线装笔记本]
+  cup:
+    name: 杯具
+    aliases: [杯, 保温杯, 玻璃杯, 办公杯, 杯碟]
+  umbrella:
+    name: 雨伞
+    aliases: [雨伞, 伞, 折叠伞]
+  bag:
+    name: 箱包
+    aliases: [公文包, 包, 文件包]
+  printing_material:
+    name: 打印材料
+    aliases: [热转印, 打印材料, 靓膜, 转印纸]

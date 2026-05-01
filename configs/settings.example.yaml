@@ -1,0 +1,18 @@
+storage:
+  backend: local
+  local_root: ./storage
+
+database:
+  url: postgresql://user:password@localhost:5432/goods_db
+
+ocr:
+  provider: paddleocr
+  enabled: false
+
+vlm:
+  provider: openai_or_local_vlm
+  enabled: false
+
+review:
+  auto_accept_threshold: 0.85
+  review_threshold: 0.60

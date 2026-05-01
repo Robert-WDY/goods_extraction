@@ -1,0 +1,21 @@
+[project]
+name = "goods-extraction-framework"
+version = "0.1.0"
+description = "Framework for extracting structured product data from mixed files."
+requires-python = ">=3.10"
+dependencies = [
+  "fastapi>=0.110",
+  "uvicorn>=0.27",
+  "pydantic>=2.0",
+  "python-multipart>=0.0.9",
+  "pandas>=2.0",
+  "openpyxl>=3.1",
+  "pymupdf>=1.24",
+  "python-pptx>=0.6.23",
+  "pillow>=10.0",
+  "opencv-python>=4.8",
+  "pyyaml>=6.0"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

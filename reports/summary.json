@@ -1,0 +1,25 @@
+{
+  "source_zip": "找货.zip",
+  "generated_at": "2026-05-01T14:18:57",
+  "entry_count": 70,
+  "folder_count": 34,
+  "file_count": 36,
+  "count_by_file_type": {
+    "image": 31,
+    "pdf": 3,
+    "spreadsheet": 2
+  },
+  "count_by_business_type_guess": {
+    "general_product_image": 10,
+    "award_product_image": 9,
+    "price_pdf": 2,
+    "notebook_product_image": 2,
+    "umbrella_product_image": 2,
+    "cup_product_image": 2,
+    "price_table_or_product_table": 2,
+    "set_product_image": 3,
+    "bag_product_image": 1,
+    "catalog_or_product_pdf": 1,
+    "price_image_or_product_with_price": 2
+  }
+}
